@@ -1,0 +1,9 @@
+ec\edu\espoch\calculadoramasacorporal\controlador\interfaz\InterfazPrincipalController.class
+ec\edu\espoch\calculadoramasacorporal\controlador\modelo\ControladorOperaciones.class
+module-info.class
+ec\edu\espoch\calculadoramasacorporal\modelo\implementacion\Operaciones.class
+ec\edu\espoch\calculadoramasacorporal\modelo\interfaz\InterfazOperacion.class
+ec\edu\espoch\calculadoramasacorporal\PrimaryController.class
+ec\edu\espoch\calculadoramasacorporal\App.class
+ec\edu\espoch\calculadoramasacorporal\modelo\objeto\Operacion.class
+ec\edu\espoch\calculadoramasacorporal\SecondaryController.class
